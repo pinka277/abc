@@ -1,0 +1,33 @@
+Why can't I see Claude Sonnet model in VS Code GitHub Copilot (including Ask mode)?
+
+There are several common reasons why the Claude Sonnet model may not appear in your GitHub Copilot chat:
+
+1. Subscription plan does not include premium models
+   - Claude Sonnet is a premium AI model available only on certain GitHub Copilot plans.
+   - GitHub Copilot Free and some older Individual plans may not have access to Claude Sonnet.
+   - Upgrade to GitHub Copilot Pro, Business, or Enterprise to unlock access to Claude Sonnet and other premium models.
+
+2. Organization policy has restricted model selection
+   - If you are using GitHub Copilot under an organization or enterprise account, your administrator may have restricted which AI models are available.
+   - Contact your GitHub organization administrator and ask them to enable Claude Sonnet (claude-3.5-sonnet or claude-3.7-sonnet) in the Copilot policy settings under the organization's GitHub settings.
+
+3. VS Code or GitHub Copilot extension is outdated
+   - The model picker and support for Claude Sonnet require a recent version of the GitHub Copilot Chat extension (v0.22 or later).
+   - Open the Extensions panel in VS Code, find "GitHub Copilot Chat", and click Update if an update is available.
+   - Also ensure VS Code itself is up to date (Help > Check for Updates).
+
+4. Model picker not enabled or not visible in the Chat UI
+   - In the Copilot Chat panel, look for the model selector dropdown (usually shown as the current model name at the top of the chat input area).
+   - If you do not see a model selector, your extension version may be too old — update as described above.
+
+5. Claude Sonnet quota has been exhausted
+   - Premium models like Claude Sonnet have a monthly usage quota on some plans.
+   - If you have used all your premium model quota for the month, Claude Sonnet may be hidden or disabled until the quota resets.
+   - Check your GitHub Copilot usage dashboard at https://github.com/settings/copilot to review remaining quota.
+
+Steps to resolve:
+- Make sure you are on GitHub Copilot Pro, Business, or Enterprise.
+- Update the GitHub Copilot and GitHub Copilot Chat extensions in VS Code to the latest version.
+- If using an organization account, ask your admin to allow model selection and enable Claude Sonnet.
+- Restart VS Code after updating extensions.
+- Open GitHub Copilot Chat, click the model name / model selector, and look for "Claude Sonnet" in the list.
